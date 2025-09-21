@@ -1,6 +1,7 @@
 Ressources
 ---
 ![alt text](slam-selection-old/robot_state_publisher.png)
+![alt text](slam-selection-old/corridor_issue.png)
 
 Usefull links
 ---
