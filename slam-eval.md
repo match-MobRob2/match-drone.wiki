@@ -66,10 +66,10 @@ In research papers → both are reported to give the full picture.
 ---
 ---
 
-* Check [Simple flight evaluation results](../match_slam/results/simple_flight/):
+* Check [Simple flight evaluation results](evo_results/simple_flight/):
 1. ATE: 
-![alt text](../match_slam/results/simple_flight/pics/APE1.png)
-![alt text](../match_slam/results/simple_flight/pics/APE-2D.png)
+![alt text](evo_results/simple_flight/pics/APE1.png)
+![alt text](evo_results/simple_flight/pics/APE-2D.png)
 2. RPE
-![alt text](../match_slam/results/simple_flight/pics/RPE.png)
-![alt text](../match_slam/results/simple_flight/pics/RPE-3D.png)
+![alt text](evo_results/simple_flight/pics/RPE.png)
+![alt text](evo_results/simple_flight/pics/RPE-3D.png)
