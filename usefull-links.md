@@ -1,6 +1,7 @@
 Ressources
 ---
-![alt](../robot_state_publisher.png)
+![alt text](../robot_state_publisher.png)
+
 
 Usefull links
 ---
