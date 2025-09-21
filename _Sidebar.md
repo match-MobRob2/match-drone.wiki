@@ -4,11 +4,11 @@
 
 **Getting started**
 
-* Step-by-step workspace setup
+* [Step-by-step workspace setup](https://github.com/match-MobRob2/match-drone/wiki/setup-workspace-stepwise)
 
-* Simulation bringup
+* [Simulation bringup](https://github.com/match-MobRob2/match-drone/wiki/sim-bringup)
 
-* SLAM performance Evaluation
+* [SLAM performance Evaluation](https://github.com/match-MobRob2/match-drone/wiki/slam-eval)
 - trajectory 
 - map
 - gazebo
