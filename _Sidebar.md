@@ -1,8 +1,8 @@
 **Wiki**
 
-* [HOME](https://github.com/match-MobRob2/match-drone/wiki)
+* [Home](https://github.com/match-MobRob2/match-drone/wiki)
 
-** Getting started **
+**Getting started**
 
 * Step-by-step workspace setup
 
