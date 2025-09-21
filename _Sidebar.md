@@ -14,5 +14,4 @@
 - gazebo
 - online dataset
 
-* []()
-* [Install that thing](../path/to-that-thing/)
+* [that section](../path/to-that-section/)
