@@ -1,4 +1,3 @@
-
 ✅ Done
 ---
 
@@ -49,14 +48,17 @@
   <li><input type="checkbox" checked disabled> add pip dependencies under requirements.txt  </li>
 </ul>
 
+### SLAM Evaluation
+<ul>
+  <li><input type="checkbox" checked disabled> Evaluate SLAM performance: compare Gazebo Odom to Fast-lio2's odometry then plot them in 3D</li>
+  <li><input type="checkbox" checked disabled> Use evo tool (https://github.com/MichaelGrupp/evo)</li>
+  <li><input type="checkbox" checked disabled> Use metrics like: ATE (Absolute Trajectory Error), RPE (Relative Pose Error)</li>
+<ul>
 
 ⏳🔜 Open
 ---
 <ul>
   <li><input type="checkbox" disabled> Add used ressources + useful links to repo</li>
-  <li><input type="checkbox" disabled> Evaluate SLAM performance: compare Gazebo Odom to Fast-lio2's odometry then plot them in 3D</li>
-  <li><input type="checkbox" disabled> Use evo tool (https://github.com/MichaelGrupp/evo)</li>
-  <li><input type="checkbox" disabled> Use metrics like: ATE (Absolute Trajectory Error), RPE (Relative Pose Error)</li>
   <li><input type="checkbox" disabled> Lokalisierung (Use "pre-loading" Mode in fast-lio2)</li>
   <li><input type="checkbox" disabled> Navigation</li>
 </ul>

@@ -3,7 +3,9 @@ messages. It works best with a US keyboard layout.
 For original documentation check this link out: https://index.ros.org/r/teleop_twist_keyboard/
 
 
-### 🕹️ Move Bindings
+🕹️ Move Bindings
+---
+
 ```python
 moveBindings = {
    'i': (1, 0, 0, 0),               # forward
@@ -26,7 +28,8 @@ moveBindings = {
    'b': (0, 0, -1, 0),              # down
 }
 ```
-### 🕹️ Speed Bindings
+🕹️ Speed Bindings
+---
 
 ```python
 speedBindings = {

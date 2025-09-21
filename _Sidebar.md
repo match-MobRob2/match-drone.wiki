@@ -6,8 +6,6 @@
 
 <!-- * [Step-by-step workspace setup](https://github.com/match-MobRob2/match-drone/wiki/setup-workspace-stepwise) -->
 
-<!-- * [Simulation bringup](https://github.com/match-MobRob2/match-drone/wiki/sim-bringup) -->
-
 * [TO-DO List](https://github.com/match-MobRob2/match-drone/wiki/to-do)
 
 * [Ressources and Usefull links](https://github.com/match-MobRob2/match-drone/wiki/usefull-links)

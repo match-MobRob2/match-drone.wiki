@@ -1,4 +1,3 @@
-
 Vor- und Nachteile der Sensoren
 ---
 

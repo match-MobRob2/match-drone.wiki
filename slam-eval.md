@@ -65,7 +65,6 @@ In research papers → both are reported to give the full picture.
 
 ---
 ---
----
 
 * Check [Simple flight evaluation results](../match_slam/results/simple_flight/):
 1. ATE: 
